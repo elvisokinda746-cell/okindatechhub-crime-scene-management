@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Results – Crime Scene Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Exam Results</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="modules.html">Modules</a>
+      <a href="exam.html">Exams</a>
+    </nav>
+  </header>
+
+  <section id="results">
+    <h2>Your Results</h2>
+    <p id="resultDetails"></p>
+    <button id="downloadCert">Download Certificate</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

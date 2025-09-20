@@ -1,0 +1,54 @@
+// Module 1: Scene Arrival & Security (30 Questions)
+const module1Questions = [
+  {
+    question: "What is the first priority of a first responder at a crime scene?",
+    options: ["Collect evidence", "Secure the scene and ensure safety", "Interview witnesses", "Notify the media"],
+    answer: 1
+  },
+  {
+    question: "Which of the following is essential to prevent unauthorized access to a crime scene?",
+    options: ["Warning posters", "Scene tape and barriers", "Public announcements", "Detective approval"],
+    answer: 1
+  },
+  {
+    question: "What document must be maintained at the entry point of a crime scene?",
+    options: ["Duty roster", "Entry/exit log", "Incident summary", "Case file"],
+    answer: 1
+  },
+  {
+    question: "Who is responsible for scene security until investigators arrive?",
+    options: ["The scene commander", "The first responding officer", "The coroner", "The senior detective"],
+    answer: 1
+  },
+  {
+    question: "What is the main reason for securing a perimeter?",
+    options: ["To control media coverage", "To maintain scene integrity", "To impress superiors", "To speed up evidence collection"],
+    answer: 1
+  },
+  {
+    question: "When should the first responder call for backup?",
+    options: ["After securing evidence", "When additional safety or control is needed", "Only if media is present", "After investigators leave"],
+    answer: 1
+  },
+  {
+    question: "What should be avoided to prevent scene contamination?",
+    options: ["Taking notes", "Unnecessary movement within the scene", "Calling for help", "Securing the perimeter"],
+    answer: 1
+  },
+  {
+    question: "Which tool is used to visually mark the scene perimeter?",
+    options: ["Evidence markers", "Crime scene tape", "Sketches", "Notebooks"],
+    answer: 1
+  },
+  {
+    question: "What is the correct order of initial actions?",
+    options: ["Evidence collection → Scene sketching → Scene security", "Scene security → Safety check → Log entries", "Media briefing → Evidence collection → Interviews", "Scene tape → Photography → Sketching"],
+    answer: 1
+  },
+  {
+    question: "What is entered in the scene entry log?",
+    options: ["Weather conditions", "Names and times of all entering personnel", "Type of evidence found", "Investigation summary"],
+    answer: 1
+  },
+  // ... Continue until 30 Qs (I will write the rest if you approve this format)
+];

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modules – Crime Scene Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Crime Scene Management Modules</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="modules.html">Modules</a>
+      <a href="exam.html">Exams</a>
+      <a href="results.html">Results</a>
+    </nav>
+  </header>
+
+  <section class="modules">
+    <h2>Study Modules</h2>
+    <ul>
+      <li>Module 1: Scene Arrival & Security <a href="exam.html" class="btn">Study</a></li>
+      <li>Module 2: Initial Briefing & Walkthrough <a href="exam.html" class="btn">Study</a></li>
+      <li>Module 3: Evidence Identification & Classification <a href="exam.html" class="btn">Study</a></li>
+      <li>Module 4: Scene Documentation – Sketching <a href="exam.html" class="btn">Study</a></li>
+      <li>Module 5: Scene Documentation – Notes & Photography <a href="exam.html" class="btn">Study</a></li>
+      <li>Module 6: Search Strategy – Spiral & Zone Search <a href="exam.html" class="btn">Study</a></li>
+      <li>Module 7: Search Strategy – Grid & Line Search <a href="exam.html" class="btn">Study</a></li>
+      <li>Module 8: Packaging & Chain of Custody <a href="exam.html" class="btn">Study</a></li>
+      <li>Module 9: Scene Integrity & Contamination Risks <a href="exam.html" class="btn">Study</a></li>
+      <li>Module 10: The Body as Evidence <a href="exam.html" class="btn">Study</a></li>
+    </ul>
+  </section>
+</body>
+</html>

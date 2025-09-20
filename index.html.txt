@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Okinda Tech Hub – Crime Scene Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Okinda Tech Hub – Crime Scene Management</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="modules.html">Modules</a>
+      <a href="exam.html">Exams</a>
+      <a href="results.html">Results</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to Crime Scene Management Training</h2>
+    <p>Learn the 10 modules and test your knowledge through interactive exams.</p>
+    <a href="modules.html" class="btn">Start Learning</a>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Name:</strong> Elvis Okinda</p>
+    <p><strong>Phone:</strong> 0757629863</p>
+    <p><strong>Email:</strong> okindatechhub@gmail.com</p>
+    <p><strong>Location:</strong> Maseno University</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Okinda Tech Hub. All rights reserved.</p>
+  </footer>
+</body>
+</html>

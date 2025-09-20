@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exams – Crime Scene Management</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Exam Portal</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="modules.html">Modules</a>
+      <a href="exam.html">Exams</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Enter Your Details</h2>
+    <form id="studentForm">
+      <input type="text" id="studentName" placeholder="Full Name" required>
+      <input type="email" id="studentEmail" placeholder="Email" required>
+      <input type="text" id="studentUniversity" placeholder="University" required>
+      <button type="submit">Start Exam</button>
+    </form>
+  </section>
+
+  <section id="examSection" style="display:none;">
+    <h2>Exam Questions</h2>
+    <form id="examForm"></form>
+    <button id="submitExam">Submit Exam</button>
+  </section>
+</body>
+</html>
